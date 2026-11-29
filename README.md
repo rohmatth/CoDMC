@@ -1,6 +1,6 @@
 # Dataset Availability and Reproducibility
 
-This directory documents the four datasets used to evaluate the **HDMC (Hybrid Deep Learning Meta-Classification)** framework for optical fiber fault detection. The framework combines a CNN–BiGRU backbone trained using two complementary treatments—SMOTETomek with Focal Loss and no resampling with Cross-Entropy—and a Logistic Regression meta-learner.
+This directory documents the four datasets used to evaluate the **CoDMC** framework for optical fiber fault detection. The framework combines a CNN–BiGRU backbone trained using two complementary treatments—SMOTETomek with Focal Loss and no resampling with Cross-Entropy—and a Logistic Regression meta-learner.
 
 ## Dataset overview
 
@@ -52,19 +52,19 @@ Download the file from the original repository and follow the original provider'
 
 ## Reproducing the experiments
 
-The repository contains five notebooks, intended to be run **sequentially from 01 to 05**, using **Run All** within each notebook:
+Run the notebooks sequentially from `01_exploratory_data_analysis.ipynb` through `05_results_consolidation.ipynb` (make sure `src/` is in the same root directory). All outputs are saved automatically to `results/`.
 
-1. `01_eda_4_dataset.ipynb` — exploratory data analysis.
-2. `02_eksperimen_hdmc.ipynb` — training and 10-fold HDMC evaluation with two treatments.
-3. `03_baseline_dan_eksternal.ipynb` — evaluation of comparison models.
-4. `04_visualisasi.ipynb` — visualizations and diagnostic plots.
-5. `05_hasil_akhir_dan_konsolidasi.ipynb` — consolidated performance and statistical analyses.
+## Repository Structure
 
-Generated tables, figures, models, and predictions are intended to be saved under `results_clean/`, without overwriting the original `results/` directory.
-
-**Before running:** Obtain the required datasets from the sources above, and place or transform them according to the input paths and preprocessing steps defined in the notebooks/source code. The **exact input paths, expected filenames, file schemas, preprocessing steps, split rules, seeds, dependency versions, and execution environment should be checked against the released code**. These details have not been independently validated in this README.
-
-**Reproducibility limitation:** When an external dataset is unavailable, its experimental results cannot be independently reproduced from this repository alone. The author-owned SOR data can support a standalone evaluation if all required preprocessing and configuration details are provided.
+```text
+.
+├── src/                                  # Modular source code (config, loaders, models, training, stats)
+├── results/                              # Generated figures, tables, models, predictions, raw artifacts
+├── 01_exploratory_data_analysis.ipynb    # Exploratory Data Analysis & outlier provenance logging
+├── 02_hdmc_experiments.ipynb             # HDMC 10-fold CV experiments
+├── 03_baselines_and_comparators.ipynb    # 9 comparator models (5 external + 4 baselines) & Wilcoxon tests
+├── 04_visualization.ipynb                # Publication-ready figures (confusion matrices, ROC/PR, CD, etc.)
+└── 05_results_consolidation.ipynb        # Excel consolidation & key findings summary
 
 ## Data rights and citation
 
@@ -74,4 +74,4 @@ Generated tables, figures, models, and predictions are intended to be saved unde
 - If you use any third-party dataset, cite its original dataset record and/or associated publication as appropriate.
 - Please cite the related HDMC publication when using the associated method; insert the complete article citation and DOI in the main repository README when available.
 
-_Last updated: 23 November 2026._
+_Last updated: 29 November 2026._
