@@ -7,6 +7,7 @@
 - Datasets: SOR, OTDR, HardFailure, SoftFailure.
 - Final evaluation: 10-fold cross-validation with one repeat (subject to configuration and the SOR group-fold guard).
 - Comparators: nine models, comprising five external architectures and four baselines.
+- 
 ## Repository Structure
 
 ```text
