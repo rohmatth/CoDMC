@@ -6,7 +6,7 @@ This directory documents the four datasets used to evaluate the **CoDMC** framew
 
 | Dataset | Origin | Availability in this repository | Official source |
 |---|---|---|---|
-| **SOR** | Collected by the study authors using an optical fiber laboratory testbed | **Author-owned data will be provided here**, subject to applicable institutional permissions | This repository (`data/`) |
+| **SOR** | Collected by the study authors using an optical fiber laboratory testbed | **Author-owned data will be provided here**, subject to applicable institutional permissions | This repository (`dataset/`) |
 | **OTDR** | Abdelli et al. | **Not redistributed**; access to the original files has not been confirmed | [IEEE DataPort dataset record](https://doi.org/10.21227/PDPN-1B78) |
 | **HardFailure** | ARNO testbed, InRete Lab, Scuola Superiore Sant'Anna | **Not redistributed**; obtain from the original repository | [HardFailure_dataset.csv](https://github.com/Network-And-Services/optical-failure-dataset/blob/main/HardFailure_dataset.csv) |
 | **SoftFailure** | ARNO testbed, InRete Lab, Scuola Superiore Sant'Anna | **Not redistributed**; obtain from the original repository | [SoftFailure_dataset.csv](https://github.com/Network-And-Services/optical-failure-dataset/blob/main/SoftFailure_dataset.csv) |
@@ -66,12 +66,3 @@ Run the notebooks sequentially from `01_exploratory_data_analysis.ipynb` through
 ├── 04_visualization.ipynb                # Publication-ready figures (confusion matrices, ROC/PR, CD, etc.)
 └── 05_results_consolidation.ipynb        # Excel consolidation & key findings summary
 
-## Data rights and citation
-
-- The authors do not claim ownership of the Abdelli OTDR, HardFailure, or SoftFailure datasets.
-- Third-party datasets remain subject to their original terms, licenses, and attribution requirements.
-- The software license in the root repository does **not** automatically apply to third-party datasets or to the author-owned SOR data.
-- If you use any third-party dataset, cite its original dataset record and/or associated publication as appropriate.
-- Please cite the related HDMC publication when using the associated method; insert the complete article citation and DOI in the main repository README when available.
-
-_Last updated: 29 November 2026._
