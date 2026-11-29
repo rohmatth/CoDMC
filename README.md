@@ -7,9 +7,20 @@
 - Datasets: SOR, OTDR, HardFailure, SoftFailure.
 - Final evaluation: 10-fold cross-validation with one repeat (subject to configuration and the SOR group-fold guard).
 - Comparators: nine models, comprising five external architectures and four baselines.
+## Repository Structure
+
+```text
+.
+├── src/                                  # Modular source code (config, loaders, models, training, stats)
+├── results/                              # Generated figures, tables, models, predictions, raw artifacts
+├── 01_exploratory_data_analysis.ipynb    # Exploratory Data Analysis & outlier provenance logging
+├── 02_hdmc_experiments.ipynb             # HDMC 10-fold CV experiments
+├── 03_baselines_and_comparators.ipynb    # 9 comparator models (5 external + 4 baselines) & Wilcoxon tests
+├── 04_visualization.ipynb                # Publication-ready figures (confusion matrices, ROC/PR, CD, etc.)
+└── 05_results_consolidation.ipynb        # Excel consolidation & key findings summary
 
 **HOW TO RUN**
-
+Run the notebooks sequentially from `01_exploratory_data_analysis.ipynb` through `05_results_consolidation.ipynb` (make sure `src/` is in the same root directory). All outputs are saved automatically to `results/`.
 
 # Dataset Availability and Reproducibility
 
