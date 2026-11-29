@@ -13,7 +13,7 @@ This directory documents the four datasets used to evaluate the **CoDMC** framew
 
 ## 1. SOR dataset (collected by the authors)
 
-The SOR dataset was collected using a laboratory optical fiber testbed and Optical Time-Domain Reflectometer (OTDR) measurements. It includes normal observations and multiple types of optical fiber fault events. The data are intended to support reproducibility of the HDMC experiments.
+The SOR dataset was collected using a laboratory optical fiber testbed and Optical Time-Domain Reflectometer (OTDR) measurements. It includes normal observations and multiple types of optical fiber fault events. The data are intended to support reproducibility of the CoDMC experiments.
 
 **Availability:** The authors plan to share their own SOR data in this repository. Please consult the files in this directory for the actual dataset, its format, and any applicable terms of use.
 
